@@ -11,7 +11,7 @@ For a local stdio client, add this entry under your existing MCP servers or use 
   "mcpServers": {
     "cloudy-email": {
       "command": "npx",
-      "args": ["-y", "@cloudy-email/mcp@0.1.0"],
+      "args": ["-y", "@cloudy-email/mcp@0.1.1"],
       "env": { "CLOUDY_MCP_MODE": "demo" }
     }
   }
@@ -22,7 +22,7 @@ Ask the assistant to call `cloudy_status`, then `cloudy_lists` with purpose `mar
 
 ## Production read access
 
-Install with `npm install --ignore-scripts @cloudy-email/mcp@0.1.0` in a trusted directory. Configure the client to launch the absolute path to `node_modules/.bin/cloudy-email-mcp` there. Inject the following server environment variables through your local secret manager before launch.
+Install with `npm install --ignore-scripts @cloudy-email/mcp@0.1.1` in a trusted directory. Configure the client to launch the absolute path to `node_modules/.bin/cloudy-email-mcp` there. Inject the following server environment variables through your local secret manager before launch.
 
 | Variable | Value |
 | --- | --- |

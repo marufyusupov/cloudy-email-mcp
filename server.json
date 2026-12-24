@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.marufyusupov/cloudy-email-mcp",
+  "title": "Cloudy.Email",
+  "description": "Preview email drafts, simulate messages and inspect list counts without sending email.",
+  "websiteUrl": "https://app.cloudy.email/mcp/",
+  "repository": {
+    "url": "https://github.com/marufyusupov/cloudy-email-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@cloudy-email/mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

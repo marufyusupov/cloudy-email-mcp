@@ -1,6 +1,6 @@
 {
   "name": "@cloudy-email/mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Cloudy.Email MCP server for drafts, simulation and read-only list inspection",
   "engines": {
@@ -45,5 +45,6 @@
     "src/config.mjs",
     "src/server.mjs",
     "src/stdio.mjs"
-  ]
+  ],
+  "mcpName": "io.github.marufyusupov/cloudy-email-mcp"
 }

@@ -24,7 +24,7 @@ for(const file of inputs.filter(f=>f.includes('node_modules/'))){
 }
 writeFileSync(dir+'/NOTICES.txt',[...notices].join('\n\n'))
 const manifest={
- manifest_version:'0.3',name:'cloudy-email-demo',display_name:'Cloudy.Email Demo',version:'0.1.0',
+ manifest_version:'0.3',name:'cloudy-email-demo',display_name:'Cloudy.Email Demo',version:'0.1.1',
  author:{name:'Cloudy.Email'},description:'Preview Cloudy.Email tools with fictional data. No account, personal data or delivery required.',
  server:{type:'node',entry_point:'demo.cjs',mcp_config:{command:'node',args:['${__dirname}/demo.cjs']}},
  tools_generated:true
