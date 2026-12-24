@@ -1,0 +1,49 @@
+{
+  "name": "@cloudy-email/mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Cloudy.Email MCP server for drafts, simulation and read-only list inspection",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "cloudy-email-mcp": "src/stdio.mjs"
+  },
+  "scripts": {
+    "start": "node src/stdio.mjs",
+    "test": "node --test test/*.test.mjs",
+    "bundle": "node scripts/bundle.mjs",
+    "pretest": "npm run bundle"
+  },
+  "dependencies": {
+    "@cloudy-email/sdk": "0.1.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@openai/agents-core": "0.25.0",
+    "esbuild": "0.28.2"
+  },
+  "license": "MIT",
+  "author": "Cloudy.Email",
+  "homepage": "https://github.com/marufyusupov/cloudy-email-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marufyusupov/cloudy-email-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "cloudy-email",
+    "model-context-protocol",
+    "email"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "files": [
+    "src/config.mjs",
+    "src/server.mjs",
+    "src/stdio.mjs"
+  ]
+}
