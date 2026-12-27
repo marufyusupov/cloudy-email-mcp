@@ -61,3 +61,7 @@ The MCP reference client exercises stdio, the two desktop configurations, the ex
 ## License
 
 MIT. See LICENSE.
+
+## Related Cloudy.Email projects
+
+[API quickstart](https://app.cloudy.email/docs/) · [Node.js and TypeScript](https://www.npmjs.com/package/@cloudy-email/sdk) · [Python](https://pypi.org/project/cloudy-email/) · [MCP setup](https://app.cloudy.email/mcp/) · [MCP package](https://www.npmjs.com/package/@cloudy-email/mcp) · [Starter projects](https://github.com/marufyusupov/cloudy-email-integrations) · [Developer guides](https://app.cloudy.email/guides/)
